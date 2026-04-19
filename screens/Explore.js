@@ -21,11 +21,14 @@ export default function Explore({ navigation }) {
       {/* 1. Tiêu đề màn hình */}
       <Text style={styles.headerTitle}>Find Products</Text>
 
-      {/* 2. Thanh tìm kiếm */}
-      <View style={styles.searchWrapper}>
+      {/* 2. Thanh tìm kiếm (Bấm vào sẽ nhảy sang màn Search) */}
+      <TouchableOpacity 
+        style={styles.searchWrapper} 
+        onPress={() => navigation.navigate('Search')}
+      >
         <Text style={{ color: '#181725', fontSize: 18, marginRight: 10 }}>🔍</Text>
-        <TextInput placeholder="Search Store" style={styles.searchInput} placeholderTextColor="#7C7C7C" />
-      </View>
+        <Text style={{ flex: 1, fontSize: 16, color: '#7C7C7C', fontWeight: '600' }}>Search Store</Text>
+      </TouchableOpacity>
 
       {/* 3. Lưới danh mục sản phẩm (Grid 2 cột) */}
       <FlatList

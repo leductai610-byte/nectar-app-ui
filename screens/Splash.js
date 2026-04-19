@@ -11,7 +11,6 @@ export default function Splash({ navigation }) {
     <View style={styles.container}>
       <StatusBar barStyle="light-content" backgroundColor="#53B175" />
       
-      {/* Chỉ giữ lại phần Text và căn giữa */}
       <View style={styles.textWrapper}>
         <Text style={styles.title}>nectar</Text>
         <Text style={styles.subtitle}>online groceries</Text>

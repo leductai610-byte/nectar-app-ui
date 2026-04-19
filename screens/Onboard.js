@@ -16,7 +16,7 @@ export default function Onboard({ navigation }) {
         
         <Image 
           source={require('../assets/logo.png')} 
-          style={styles.logoIcon} // Dùng style mới ở dưới
+          style={styles.logoIcon}
           resizeMode="contain"
         />
 
